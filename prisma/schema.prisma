@@ -1,0 +1,39 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                 String        @id @default(auto()) @map("_id") @db.ObjectId
+  email              String        @unique
+  name               String?
+  // Accessibility Preferences
+  highContrast       Boolean       @default(false)
+  highContrastScheme String        @default("yellow") // "yellow" or "green"
+  speechRate         Float         @default(1.0)
+  preferredVoice     String        @default("en-US")
+  privacyMode        Boolean       @default(false)
+  hapticsEnabled     Boolean       @default(true)
+  createdAt          DateTime      @default(now())
+  updatedAt          DateTime      @updatedAt
+  scanHistories      ScanHistory[]
+}
+
+model ScanHistory {
+  id               String   @id @default(auto()) @map("_id") @db.ObjectId
+  imageUrl         String   // Stored in S3, MongoDB only stores string
+  textContent      String?
+  sceneDescription String?
+  createdAt        DateTime @default(now())
+
+  // Relations
+  userId String @db.ObjectId
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([createdAt])
+}

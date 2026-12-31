@@ -1,0 +1,45 @@
+{
+  "contacts": [
+    {
+      "id": "1798720051702",
+      "name": "tamanna",
+      "email": "ajagiatamanna@gmail.com",
+      "phone": "7600020751",
+      "message": "Help ",
+      "timestamp": "2026-12-31T12:27:31.703Z"
+    },
+    {
+      "id": "1783589826215",
+      "name": "TAMANNA AJAGIA",
+      "email": "23ce119.tamanna.ajagia@vvpedulink.ac.in",
+      "phone": "7600020751",
+      "message": "Need Help",
+      "timestamp": "2026-07-09T09:37:06.215Z"
+    },
+    {
+      "id": "1783569462930",
+      "name": "TAMANNA AJAGIA",
+      "email": "23ce119.tamanna.ajagia@vvpedulink.ac.in",
+      "phone": "7600020751",
+      "message": "Hi\n",
+      "timestamp": "2026-07-09T03:57:42.930Z"
+    }
+  ],
+  "recentLocations": [
+    {
+      "id": "1783589313812",
+      "destination": "Ahmedabad",
+      "timestamp": "2026-07-09T09:28:33.812Z"
+    },
+    {
+      "id": "1783580911188",
+      "destination": "Rajkot",
+      "timestamp": "2026-07-09T07:08:31.188Z"
+    },
+    {
+      "id": "1777489675779",
+      "destination": "Surat",
+      "timestamp": "2026-04-29T19:07:55.780Z"
+    }
+  ]
+}
